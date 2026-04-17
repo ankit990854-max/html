@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+
+.header {
+    background: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+.logo-text {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu li {
+    cursor: pointer;
+}
+
+.menu li:hover {
+    color: #1abc9c;
+}
+/* main container */
+.hero {
+    height: 90vh;
+    background: url('the-beacon.jpg') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.content {
+    text-align: left;
+    
+}
+
+.content h2 {
+    background: #eee;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-left: 600px;
+    margin-bottom: 20px;
+}
+
+
+.content p {
+    background: #222;
+    color: #fff;
+    display: block;
+    width: fit-content;
+    padding: 10px 15px;
+    margin: 8px 0;
+    margin-left: 600px;
+}
+
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    margin-left: 600px;
+    background: #1abc9c;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a085;
+}
+
+/* boxes */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.card {
+    text-align: center;
+}
+
+.card img {
+    width: 250px;
+    border: 3px solid black;
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* footer */
+.footer {
+    background: #222;
+    color: #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+    color: white;
+}
+.social span {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #fff4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social span:hover {
+    background: #1abc9c;
+    background-color: white;
+    color: rgb(255, 253, 253);
+    border: none;
+}

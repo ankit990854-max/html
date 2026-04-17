@@ -1,0 +1,321 @@
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+
+    }
+    
+    .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 40px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+        font-size: 42px;
+        color: #9f2089;
+        font-weight: bold;
+    }
+
+    .search {
+        flex: 1;
+        margin: 0 40px;
+    }
+
+    .search input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .right-menu {
+        display: flex;
+        gap: 30px;
+        font-size: 40px;
+    }
+
+    .category-bar {
+        display: flex;
+        gap: 75px;
+        padding: 12px 50px;
+        border-bottom: 1px solid #ddd;
+        position: relative;
+    }
+
+    .dropdown {
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .category-bar .popular:hover .dropdown {
+        display: flex;
+    }
+
+    .left-panel {
+        width: 200px;
+        height: 200px;
+        background: #f7f7f7;
+        padding: 0px;
+    }
+
+    .right-panel {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 8px 12px;
+        background: white;
+    }
+
+    .search-box svg {
+        margin-right: 8px;
+        font-size: 20px;
+        fill: gray;
+    }
+
+    .search-box input {
+        border: none;
+        outline: none;
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .right-menu span {
+        position: relative;
+        top: 0px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 10px;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    .section1 {
+        display: flex;
+        height: 30px;
+        border: 2px solid red;
+        background-color: rgb(228, 218, 218);
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        padding-right: 30px;
+        
+    }
+
+    .image {
+        width: 1500px;
+
+    }
+
+    .shopnow h1 {
+        width: 400px;
+        position: absolute;
+        right: 2px;
+        padding: 70px;
+        bottom: 200px;
+        color: white;
+        font-weight: 700;
+        font-size: 25px;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .shopbtn {
+        width: 180px;
+        height: 60px;
+        border-radius: 8px;
+        margin-top: 40px;
+        font-size: 16px;
+    }
+
+    .returnoption {
+        border: 1px solid black;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        height: 60px;
+        align-items: center;
+        margin-bottom: 10px;
+        background-color: white;
+        width: 1450px;
+        color: black;
+        border-radius: 15px;
+
+
+
+
+
+    }
+
+    .option1 {
+        border-right: 1px solid magenta;
+        padding-right: 22px;
+        width: 200px;
+
+
+    }
+
+    .option2 {
+        border-right: 1px solid magenta;
+        padding-right: 12px;
+        width: 200px;
+
+
+
+    }
+
+    .section2 {
+        display: flex;
+        gap: 80px;
+        justify-content: space-around;
+        height: 250px;
+        align-items: center;
+
+    }
+
+    .wearcontainer {
+        position: relative;
+        bottom: 0px;
+        transition-property: bottom;
+        transition-duration: 10ms;
+
+
+    }
+
+    .wearcontainer :hover {
+
+        bottom: 8px;
+
+    }
+</style>
+
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">meesho</div>
+        <div class="search">
+            <div class="search-box">
+
+
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_1770_1836)">
+                        <path
+                            d="M19.7695 18.6698L16.0096 14.9098C17.3296 13.3298 18.1296 11.2999 18.1296 9.07989C18.1296 4.05995 14.0697 0 9.05978 0C4.0599 0 0 4.05995 0 9.07989C0 14.0998 4.0599 18.1598 9.05978 18.1598C11.2897 18.1598 13.3297 17.3498 14.9096 16.0098L18.6695 19.7698C18.9695 20.0698 19.4695 20.0698 19.7695 19.7698C20.0795 19.4698 20.0795 18.9698 19.7695 18.6698ZM9.05978 16.5998C4.91988 16.5998 1.54996 13.2298 1.54996 9.07989C1.54996 4.92994 4.91988 1.55998 9.05978 1.55998C13.1997 1.55998 16.5696 4.92994 16.5696 9.07989C16.5696 13.2298 13.1997 16.5998 9.05978 16.5998Z"
+                            fill="#8B8BA3"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_1770_1836">
+                            <rect width="19.9995" height="19.9998" fill="white"></rect>
+                        </clipPath>
+                    </defs>
+                </svg>
+
+                <input type="text" placeholder="Try Saree, Kurti or Search by Product Code">
+            </div>
+        </div>
+
+        <div class="right-menu">
+
+            <span>Become a supplier</span>
+            <span>Investor Relations</span>
+            <span>
+                <svg width="20" height="25" viewBox="0 0 24 24">
+                    <path
+                        d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z" />
+                </svg>
+                Profile
+            </span>
+            <span>
+                <svg width="30" height="25" viewBox="0 0 24 24" fill="none">
+                    <path
+                        d="M7 4h-2l-1 2h2l3.6 7.59-1.35 2.44C7.52 16.37 8.48 18 10 18h9v-2h-9l1.1-2h6.45c.75 0 1.41-.41 1.75-1.03L23 6H6"
+                        fill="black" />
+                    <circle cx="10.5" cy="20.5" r="1.5" fill="black" />
+                    <circle cx="17.5" cy="20.5" r="1.5" fill="black" />
+                </svg>
+                Cart
+            </span>
+        </div>
+    </div>
+    <div class="category-bar">
+        <div class="popular">
+            <span style="color:#9f2089;">Popular</span>
+
+            <div class="dropdown">
+                <div class="left-panel">
+                    <p><b>Featured</b></p>
+                    <p>Smartphones</p>
+                    <p>Top Brands</p>
+                    <p>Apples</p>
+                </div>
+
+                <div class="right-panel">
+                    <p>Jewellery</p>
+                    <p>Men Fashion</p>
+                    <p>Kids</p>
+                    <p>Footwear</p>
+                    <p>Beauty</p>
+                    <p>Grocery</p>
+                    <p>Electronics</p>
+                    <p>Kitchen</p>
+                    <p>Bags</p>
+                </div>
+            </div>
+        </div>
+
+        <span>Women</span>
+        <span>Men</span>
+        <span>Kids</span>
+        <span>Home</span>
+        <span>Beauty</span>
+        <span>Kids & Toys</span>
+        <span>Home & Kitchen</span>
+        <span>Lingerie</span>
+        <span>Western</span>
+
+
+    </div>
+    <section class="section1">
+        <div class="imagecontainer">
+            <img class="image" src="image.jpg" alt="">
+        </div>
+        <div class="shopnow">
+            <h1>Smart Shopping Trusted By Millions</h1>
+        </div>
+        <button class="shopbtn">Shop Now</button>
+        <div class="returnoption">
+            <div class="option1">7 Days Easy Return</div>
+            <div class="option2"> Cash On Delivery</div>
+            <div class="option3">Lovest Price</div>
+        </div>
+    </section>
+    <section class="section2">
+        <div class="wearcontainer">
+            <img src="1744634654837.webp" alt="">
+            <h4>Ethnic Wear</h4>
+        </div>
+    </section>
+
+</body>
+
+</html>

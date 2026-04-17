@@ -1,0 +1,63 @@
+*{
+    margin: ;
+    box-sizing: border-box;
+}
+.body{
+     margin: 0;
+     padding: 0;
+     width: 100%;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+img{
+    width: 100%;
+}
+.header{
+    height: 75px;
+    outline: 1px solid red;
+    padding: 0px 10px;
+    display: flex;
+    align-items: center;
+}
+.logocontainer{
+    width: 155px;
+
+}
+.searchicon{
+    width: 20px;
+    margin: 7px;
+}
+
+.searchinputcontainer{
+     width: 390px;
+     height: 45px;
+    outline: 1px solid #626060;
+    display: flex;
+    margin-left: 25px;
+    border-radius: 5px;
+    align-items: center;
+    padding: 10px;
+}
+.inputsearch{
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.rightmenu{
+    width: 200px;
+}
+
+.dawloadcontainer{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding-left: 100px;
+    margin-left: 100px;
+    font-size: 20px;
+    
+    
+}
+.dawloadcontainer p{
+    margin: 0px;
+    padding: 0px;
+}
